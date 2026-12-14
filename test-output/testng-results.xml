@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-14T21:04:35 IST" name="Default suite" finished-at="2026-12-14T21:06:34 IST" duration-ms="119307">
+    <groups>
+    </groups>
+    <test started-at="2026-12-14T21:04:35 IST" name="Default test" finished-at="2026-12-14T21:06:34 IST" duration-ms="119307">
+      <class name="Testingpack.ExecuteTestcases">
+        <test-method is-config="true" signature="Openbro()[pri:0, instance:Testingpack.ExecuteTestcases@6e509ffa]" started-at="2026-12-14T21:04:35 IST" name="Openbro" finished-at="2026-12-14T21:04:36 IST" duration-ms="1151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Openbro -->
+        <test-method signature="OrangeHRMTestCases()[pri:0, instance:Testingpack.ExecuteTestcases@6e509ffa]" started-at="2026-12-14T21:04:36 IST" name="OrangeHRMTestCases" finished-at="2026-12-14T21:06:34 IST" duration-ms="118114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OrangeHRMTestCases -->
+        <test-method is-config="true" signature="Af()[pri:0, instance:Testingpack.ExecuteTestcases@6e509ffa]" started-at="2026-12-14T21:06:34 IST" name="Af" finished-at="2026-12-14T21:06:34 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Af -->
+      </class> <!-- Testingpack.ExecuteTestcases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

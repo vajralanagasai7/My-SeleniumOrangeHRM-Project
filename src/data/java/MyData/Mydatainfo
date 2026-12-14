@@ -1,0 +1,39 @@
+URL= http://127.0.0.1/orangehrm-2.5.0.2/login.php
+
+UN=Nagasai
+
+PW=Nagasai@67
+
+XUN=//input[@type='text']
+
+XPW=//input[@tabindex='2']
+
+XSBM=//input[@type='Submit']
+
+XPIM=//li[@id='pim']
+XAEM=//span[text () ='Add Employee' ]
+XIF=//iframe[@id='rightMenu']
+XINP=//input[@id= 'txtEmployeeId']
+XLSN=//input[@id= 'txtEmpLastName']
+XFSN=//input[@id= 'txtEmpFirstName']
+XMDN=//input[@id= 'txtEmpMiddleName']
+XNCN=//input[@id= 'txtEmpNickName']
+XPHOTO=//input[@id= 'photofile']
+XSV=//input[@id= 'btnEdit']
+
+XOFM=//iframe[@name= 'rightMenu']
+
+XBB=//input[@class= 'backbutton']
+
+XCLB=//input[@class= 'checkbox']
+XDTB=//input[@value='Delete']
+
+//here adding the middle name xpath data
+
+
+XEMP=//td[text()='{id}']/following-sibling::td/a
+XEDTBTTN=//input[@value='Edit']
+XEDITSAV=//input[@value='Save']
+
+//Delete
+XDELTROW=//table[@class='data-table']/tbody/tr[1]/td[1]/input
